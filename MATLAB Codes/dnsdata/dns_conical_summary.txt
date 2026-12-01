@@ -1,0 +1,2 @@
+# kappa sigma = 2 pi: head-on down DNS bound, theory; head-on up DNS bound, theory; co-directional not simulated
+0.0059177552 2.490274e-07 0.023001262 3.2932425e-42 NaN NaN

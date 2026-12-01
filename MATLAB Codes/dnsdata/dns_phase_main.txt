@@ -1,0 +1,5 @@
+# phi, Theta_w of the simulation, Theta_w of the tube-beam solution (deg), kappa sigma = 2 pi
+30 268.16332 269.54425
+60 270.03624 269.07102
+90 265.05513 268.66837
+120 272.57877 268.59853

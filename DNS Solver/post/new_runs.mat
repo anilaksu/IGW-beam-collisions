@@ -1,0 +1,2227 @@
+# Created by Octave 8.4.0, Tue Nov 24 10:34:07 2026 +03 <root@vm>
+# name: D
+# type: cell
+# rows: 1
+# columns: 9
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 24
+# name: psi_dns
+# type: scalar
+29.15841530223091
+
+
+# name: psi_peak
+# type: scalar
+29
+
+
+# name: Delta
+# type: scalar
+1.2398216033624554
+
+
+# name: corr
+# type: scalar
+0.99859150114423756
+
+
+# name: Theta_th
+# type: scalar
+-90.927422257337881
+
+
+# name: Theta_dns
+# type: scalar
+-89.687600653975423
+
+
+# name: run
+# type: sq_string
+# elements: 1
+# length: 10
+wide_phi60
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+dn
+
+
+# name: pm
+# type: scalar
+1
+
+
+# name: omega
+# type: scalar
+0.80000000000000004
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 5
+plane
+
+
+# name: at
+# type: double_range
+# base, limit, increment
+2.5 3.5 0.25
+
+
+# name: focused
+# type: bool
+1
+
+
+# name: P1_nom
+# type: scalar
+0.8954248268626267
+
+
+# name: P2_nom
+# type: scalar
+1.0038151099982884
+
+
+# name: sigma
+# type: matrix
+# rows: 1
+# columns: 2
+ 1.2172076257899018 1.2501216788748135
+
+
+# name: A
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.00029152860131702763 0.00022181236159796939
+
+
+# name: Fn
+# type: matrix
+# rows: 1
+# columns: 5
+ 109445.4167662586 107584.38709807224 105623.01040605985 103696.15681855897 101291.199006914
+
+
+# name: Fn_mean
+# type: scalar
+105528.03401917274
+
+
+# name: Fn0
+# type: matrix
+# rows: 1
+# columns: 5
+ 115970.85458666841 114660.72202774794 113223.85274678623 111803.61215522379 109844.54493063623
+
+
+# name: Fn0_mean
+# type: scalar
+113100.71728941251
+
+
+# name: decay
+# type: matrix
+# rows: 1
+# columns: 5
+ 0.94373208817278176 0.93828457727692305 0.9328688950576085 0.92748485330323016 0.92213226492837286
+
+
+# name: th
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: ideal
+# type: scalar
+103179.72366226735
+
+
+# name: psi_ideal
+# type: scalar
+28.817132656911458
+
+
+# name: ph_ideal
+# type: scalar
+-90.927422257337881
+
+
+# name: other_ideal
+# type: scalar
+3.2617249307035061e-105
+
+
+# name: disp
+# type: scalar
+103179.72366226735
+
+
+# name: psi_disp
+# type: scalar
+28.817132656911458
+
+
+# name: other_disp
+# type: scalar
+3.2617249307035061e-105
+
+
+# name: measured
+# type: scalar
+111573.27016103813
+
+
+
+
+# name: Fn_other
+# type: matrix
+# rows: 1
+# columns: 5
+ -2.7153352796060983 0.61211861708880444 0.93183463614752216 0.77968372397382668 0.61307826184556014
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 25
+# name: uv
+# type: sq_string
+# elements: 1
+# length: 6
+from p
+
+
+# name: psi_dns
+# type: scalar
+-60.505409703174536
+
+
+# name: psi_peak
+# type: matrix
+# rows: 1
+# columns: 3
+ -58.866629627772205 -60.910512985758956 -61.739086495992446
+
+
+# name: Delta
+# type: scalar
+2.3880318096148394
+
+
+# name: corr
+# type: scalar
+0.70251849140300893
+
+
+# name: Theta_th
+# type: scalar
+88.685438491144851
+
+
+# name: Theta_dns
+# type: scalar
+91.073470300759695
+
+
+# name: run
+# type: sq_string
+# elements: 1
+# length: 10
+wide_phi60
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+up
+
+
+# name: pm
+# type: scalar
+-1
+
+
+# name: omega
+# type: scalar
+0.20000000000000001
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 3
+cyl
+
+
+# name: at
+# type: matrix
+# rows: 1
+# columns: 3
+ 3.5 4.25 5
+
+
+# name: focused
+# type: bool
+1
+
+
+# name: P1_nom
+# type: scalar
+0.8954248268626267
+
+
+# name: P2_nom
+# type: scalar
+1.0038151099982884
+
+
+# name: sigma
+# type: matrix
+# rows: 1
+# columns: 2
+ 1.2172076257899018 1.2501216788748135
+
+
+# name: A
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.00029152860131702763 0.00022181236159796939
+
+
+# name: Fn
+# type: matrix
+# rows: 1
+# columns: 3
+ 9089.5349114741293 7600.4403772765218 5896.2142314180628
+
+
+# name: Fn_mean
+# type: scalar
+7528.7298400562377
+
+
+# name: Fn0
+# type: matrix
+# rows: 1
+# columns: 3
+ 14405.486408264496 13292.90029542587 11379.626980572551
+
+
+# name: Fn0_mean
+# type: scalar
+13026.004561420974
+
+
+# name: decay
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.63097729947247183 0.57176689874758613 0.51813774225501041
+
+
+# name: th
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: ideal
+# type: scalar
+13746.95393615966
+
+
+# name: psi_ideal
+# type: scalar
+-59.110371414761538
+
+
+# name: ph_ideal
+# type: scalar
+88.685438491144851
+
+
+# name: other_ideal
+# type: scalar
+0
+
+
+# name: disp
+# type: scalar
+13746.95393615966
+
+
+# name: psi_disp
+# type: scalar
+-59.110371414761538
+
+
+# name: other_disp
+# type: scalar
+0
+
+
+# name: measured
+# type: scalar
+14628.143538855404
+
+
+
+
+# name: Fn_other
+# type: scalar
+NaN
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 24
+# name: psi_dns
+# type: scalar
+52.717413802622396
+
+
+# name: psi_peak
+# type: scalar
+45
+
+
+# name: Delta
+# type: scalar
+-6.0293920231038811
+
+
+# name: corr
+# type: scalar
+0.92747452346495374
+
+
+# name: Theta_th
+# type: scalar
+-123.97311054213789
+
+
+# name: Theta_dns
+# type: scalar
+-130.00250256524177
+
+
+# name: run
+# type: sq_string
+# elements: 1
+# length: 17
+cancel_sum_phi135
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+dn
+
+
+# name: pm
+# type: scalar
+1
+
+
+# name: omega
+# type: scalar
+0.90000000000000002
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 5
+plane
+
+
+# name: at
+# type: double_range
+# base, limit, increment
+1.5 2.1000000000000001 0.14999999999999999
+
+
+# name: focused
+# type: bool
+0
+
+
+# name: P1_nom
+# type: scalar
+0.96802759582693088
+
+
+# name: P2_nom
+# type: scalar
+0.99078368163900943
+
+
+# name: sigma
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.77443402145844931 0.82920752971113876
+
+
+# name: A
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.00095284159805270529 0.00068050827172621425
+
+
+# name: Fn
+# type: matrix
+# rows: 1
+# columns: 5
+ 319.43456950954936 316.38084655666734 312.79658102948667 309.16383900310973 305.7709329697459
+
+
+# name: Fn_mean
+# type: scalar
+312.7093538137118
+
+
+# name: Fn0
+# type: matrix
+# rows: 1
+# columns: 5
+ 319.93497183680688 316.92604798153945 313.38463077012585 309.79351852352272 306.44163321322407
+
+
+# name: Fn0_mean
+# type: scalar
+313.29616046504384
+
+
+# name: decay
+# type: matrix
+# rows: 1
+# columns: 5
+ 0.99843592488690869 0.99827972036901214 0.99812355271158604 0.99796742190277554 0.99781132793072069
+
+
+# name: th
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: ideal
+# type: scalar
+341.39790456415579
+
+
+# name: psi_ideal
+# type: scalar
+54.900900760667732
+
+
+# name: ph_ideal
+# type: scalar
+-93.310953974936524
+
+
+# name: other_ideal
+# type: scalar
+205.19893881989645
+
+
+# name: disp
+# type: scalar
+336.19345488316429
+
+
+# name: psi_disp
+# type: scalar
+54.905376807779106
+
+
+# name: other_disp
+# type: scalar
+201.99365910428335
+
+
+# name: measured
+# type: scalar
+310.48734260069426
+
+
+
+
+# name: Fn_other
+# type: matrix
+# rows: 1
+# columns: 5
+ 255.06488084869093 246.39133449299837 237.61274418301494 229.35461002159857 222.25674281209646
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 24
+# name: psi_dns
+# type: scalar
+34.702190661082327
+
+
+# name: psi_peak
+# type: scalar
+-57
+
+
+# name: Delta
+# type: scalar
+-7.7927246895191509
+
+
+# name: corr
+# type: scalar
+0.88497682359305174
+
+
+# name: Theta_th
+# type: scalar
+-131.07167819038358
+
+
+# name: Theta_dns
+# type: scalar
+-138.86440287990274
+
+
+# name: run
+# type: sq_string
+# elements: 1
+# length: 17
+cancel_sum_phi135
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+up
+
+
+# name: pm
+# type: scalar
+1
+
+
+# name: omega
+# type: scalar
+0.90000000000000002
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 5
+plane
+
+
+# name: at
+# type: double_range
+# base, limit, increment
+1.5 2.1000000000000001 0.14999999999999999
+
+
+# name: focused
+# type: bool
+0
+
+
+# name: P1_nom
+# type: scalar
+0.96802759582693088
+
+
+# name: P2_nom
+# type: scalar
+0.99078368163900943
+
+
+# name: sigma
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.77443402145844931 0.82920752971113876
+
+
+# name: A
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.00095284159805270529 0.00068050827172621425
+
+
+# name: Fn
+# type: matrix
+# rows: 1
+# columns: 5
+ 255.06488084869093 246.39133449299837 237.61274418301494 229.35461002159857 222.25674281209646
+
+
+# name: Fn_mean
+# type: scalar
+238.13606247167988
+
+
+# name: Fn0
+# type: matrix
+# rows: 1
+# columns: 5
+ 255.57227026742777 246.93051198654058 238.18001117849627 229.94782248284255 222.87584924770437
+
+
+# name: Fn0_mean
+# type: scalar
+238.70129303260231
+
+
+# name: decay
+# type: matrix
+# rows: 1
+# columns: 5
+ 0.99801469299386081 0.9978164808828015 0.99761832660652539 0.99742023014247827 0.99722219146804092
+
+
+# name: th
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: ideal
+# type: scalar
+205.19893881989645
+
+
+# name: psi_ideal
+# type: scalar
+26.570058175842522
+
+
+# name: ph_ideal
+# type: scalar
+-96.976792499576135
+
+
+# name: other_ideal
+# type: scalar
+341.39790456415579
+
+
+# name: disp
+# type: scalar
+201.99365910428335
+
+
+# name: psi_disp
+# type: scalar
+26.606028494062492
+
+
+# name: other_disp
+# type: scalar
+336.19345488316429
+
+
+# name: measured
+# type: scalar
+176.84214890701674
+
+
+
+
+# name: Fn_other
+# type: matrix
+# rows: 1
+# columns: 5
+ 319.43456950954936 316.38084655666734 312.79658102948667 309.16383900310973 305.7709329697459
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 25
+# name: uv
+# type: sq_string
+# elements: 1
+# length: 6
+from p
+
+
+# name: psi_dns
+# type: scalar
+15.323907661057333
+
+
+# name: psi_peak
+# type: matrix
+# rows: 1
+# columns: 3
+ 12.023531793053328 14.856667820228559 19.091523369890108
+
+
+# name: Delta
+# type: scalar
+1.0217637156015313
+
+
+# name: corr
+# type: scalar
+0.13128355771276448
+
+
+# name: Theta_th
+# type: scalar
+100.84639440887489
+
+
+# name: Theta_dns
+# type: scalar
+101.86815812447642
+
+
+# name: run
+# type: sq_string
+# elements: 1
+# length: 16
+cancel_dif_phi30
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+dn
+
+
+# name: pm
+# type: scalar
+-1
+
+
+# name: omega
+# type: scalar
+0.20000000000000001
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 3
+cyl
+
+
+# name: at
+# type: matrix
+# rows: 1
+# columns: 3
+ 3 4 5
+
+
+# name: focused
+# type: bool
+0
+
+
+# name: P1_nom
+# type: scalar
+0.98151865665876625
+
+
+# name: P2_nom
+# type: scalar
+0.89149876879107548
+
+
+# name: sigma
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.64275515251014526 0.81362690678367355
+
+
+# name: A
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.0015413586811500557 0.00063195302444988698
+
+
+# name: Fn
+# type: matrix
+# rows: 1
+# columns: 3
+ 47.559840284859675 35.706167612769597 29.720137545962281
+
+
+# name: Fn_mean
+# type: scalar
+37.662048481197182
+
+
+# name: Fn0
+# type: matrix
+# rows: 1
+# columns: 3
+ 47.627209040520206 35.773616777309527 29.790326799416569
+
+
+# name: Fn0_mean
+# type: scalar
+37.730384205748763
+
+
+# name: decay
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.99858549856231937 0.99811455562461571 0.99764389112187701
+
+
+# name: th
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: ideal
+# type: scalar
+5.5065510695262052
+
+
+# name: psi_ideal
+# type: scalar
+4.4140617449338713
+
+
+# name: ph_ideal
+# type: scalar
+92.573435772392614
+
+
+# name: other_ideal
+# type: scalar
+4.5951574929008793e-08
+
+
+# name: disp
+# type: scalar
+2.8018637218657831
+
+
+# name: psi_disp
+# type: scalar
+-1.227614232484483
+
+
+# name: other_disp
+# type: scalar
+1.8612491651716965e-10
+
+
+# name: measured
+# type: scalar
+0.33548206028350597
+
+
+
+
+# name: Fn_other
+# type: scalar
+NaN
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 25
+# name: uv
+# type: sq_string
+# elements: 1
+# length: 6
+stored
+
+
+# name: psi_dns
+# type: scalar
+41.750332328986424
+
+
+# name: psi_peak
+# type: matrix
+# rows: 1
+# columns: 3
+ 42.244949366030234 39.736918000774864 43.269129620154189
+
+
+# name: Delta
+# type: scalar
+-165.23285521184619
+
+
+# name: corr
+# type: scalar
+0.0086096197543602503
+
+
+# name: Theta_th
+# type: scalar
+34.159078476561568
+
+
+# name: Theta_dns
+# type: scalar
+-131.07377673528461
+
+
+# name: run
+# type: sq_string
+# elements: 1
+# length: 16
+cancel_dif_phi90
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+dn
+
+
+# name: pm
+# type: scalar
+-1
+
+
+# name: omega
+# type: scalar
+0.10000000000000001
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 3
+cyl
+
+
+# name: at
+# type: matrix
+# rows: 1
+# columns: 3
+ 2 2.5 3
+
+
+# name: focused
+# type: bool
+0
+
+
+# name: P1_nom
+# type: scalar
+0.96782775050952319
+
+
+# name: P2_nom
+# type: scalar
+0.97115227729472942
+
+
+# name: sigma
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.77150164758900053 0.82132798201426716
+
+
+# name: A
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.0019127289732161819 0.0013603962156974593
+
+
+# name: Fn
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.9639202691814523 0.51569131551874858 0.11359670475789883
+
+
+# name: Fn_mean
+# type: scalar
+0.86440276315269982
+
+
+# name: Fn0
+# type: matrix
+# rows: 1
+# columns: 3
+ 1.9644015886726773 0.51584929934917911 0.11363846596209939
+
+
+# name: Fn0_mean
+# type: scalar
+0.86462978466131857
+
+
+# name: decay
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.99975497907657962 0.99969374034116187 0.99963250820180483
+
+
+# name: th
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: ideal
+# type: scalar
+1.200232909686054e-12
+
+
+# name: psi_ideal
+# type: scalar
+-11.181946546307515
+
+
+# name: ph_ideal
+# type: scalar
+146.6680249853602
+
+
+# name: other_ideal
+# type: scalar
+9.4168972259556556e-14
+
+
+# name: disp
+# type: scalar
+1.0184119078872152e-12
+
+
+# name: psi_disp
+# type: scalar
+-10.245225365276861
+
+
+# name: other_disp
+# type: scalar
+4.7741362530007995e-14
+
+
+# name: measured
+# type: scalar
+5.5900020697371048e-14
+
+
+
+
+# name: Fn_other
+# type: scalar
+NaN
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 24
+# name: psi_dns
+# type: scalar
+40.797151050179728
+
+
+# name: psi_peak
+# type: scalar
+39
+
+
+# name: Delta
+# type: scalar
+-11.033721488755395
+
+
+# name: corr
+# type: scalar
+0.94401396152504802
+
+
+# name: Theta_th
+# type: scalar
+-128.09276690936733
+
+
+# name: Theta_dns
+# type: scalar
+-139.12648839812272
+
+
+# name: run
+# type: sq_string
+# elements: 1
+# length: 16
+cutoff_sum_phi90
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+dn
+
+
+# name: pm
+# type: scalar
+1
+
+
+# name: omega
+# type: scalar
+0.96999999999999997
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 5
+plane
+
+
+# name: at
+# type: double_range
+# base, limit, increment
+1.5 2.1000000000000001 0.14999999999999999
+
+
+# name: focused
+# type: bool
+0
+
+
+# name: P1_nom
+# type: scalar
+0.94459130880738518
+
+
+# name: P2_nom
+# type: scalar
+0.96379940830516264
+
+
+# name: sigma
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.76861064475721896 0.78644413884348308
+
+
+# name: A
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.00094836789009274016 0.00078485099511187801
+
+
+# name: Fn
+# type: matrix
+# rows: 1
+# columns: 5
+ 1968.8881643343209 1891.5866134253972 1781.162690014919 1653.7941792723773 1533.5651641175782
+
+
+# name: Fn_mean
+# type: scalar
+1765.7993622329184
+
+
+# name: Fn0
+# type: matrix
+# rows: 1
+# columns: 5
+ 2019.2641706261184 1944.8860914084962 1835.9765444185521 1708.9932671405113 1588.7524529806758
+
+
+# name: Fn0_mean
+# type: scalar
+1819.5745053148707
+
+
+# name: decay
+# type: matrix
+# rows: 1
+# columns: 5
+ 0.97505229527438342 0.97259506445207833 0.97014457806104903 0.96770081607138614 0.96526375851721891
+
+
+# name: th
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: ideal
+# type: scalar
+2482.6233727547688
+
+
+# name: psi_ideal
+# type: scalar
+37.382051484653601
+
+
+# name: ph_ideal
+# type: scalar
+-94.492723370087234
+
+
+# name: other_ideal
+# type: scalar
+0.00080312361400427439
+
+
+# name: disp
+# type: scalar
+2371.7065370714186
+
+
+# name: psi_disp
+# type: scalar
+37.373273467774531
+
+
+# name: other_disp
+# type: scalar
+0.00075474329207233116
+
+
+# name: measured
+# type: scalar
+2426.5974459690183
+
+
+
+
+# name: Fn_other
+# type: matrix
+# rows: 1
+# columns: 5
+ 96.060047159691337 86.644262031850587 74.667634185319983 60.765920394067763 46.893826277414426
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 24
+# name: psi_dns
+# type: scalar
+41.443610836267119
+
+
+# name: psi_peak
+# type: scalar
+29
+
+
+# name: Delta
+# type: scalar
+64.48128237256968
+
+
+# name: corr
+# type: scalar
+0.44223764403686955
+
+
+# name: Theta_th
+# type: scalar
+72.658664957617361
+
+
+# name: Theta_dns
+# type: scalar
+137.13994733018706
+
+
+# name: run
+# type: sq_string
+# elements: 1
+# length: 16
+cutoff_sum_phi90
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+up
+
+
+# name: pm
+# type: scalar
+1
+
+
+# name: omega
+# type: scalar
+0.96999999999999997
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 5
+plane
+
+
+# name: at
+# type: double_range
+# base, limit, increment
+1.5 2.1000000000000001 0.14999999999999999
+
+
+# name: focused
+# type: bool
+0
+
+
+# name: P1_nom
+# type: scalar
+0.94459130880738518
+
+
+# name: P2_nom
+# type: scalar
+0.96379940830516264
+
+
+# name: sigma
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.76861064475721896 0.78644413884348308
+
+
+# name: A
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.00094836789009274016 0.00078485099511187801
+
+
+# name: Fn
+# type: matrix
+# rows: 1
+# columns: 5
+ 96.060047159691337 86.644262031850587 74.667634185319983 60.765920394067763 46.893826277414426
+
+
+# name: Fn_mean
+# type: scalar
+73.006338009668823
+
+
+# name: Fn0
+# type: matrix
+# rows: 1
+# columns: 5
+ 97.770367473386813 88.342520439842744 76.265431101974499 62.175689770004453 48.066359295317085
+
+
+# name: Fn0_mean
+# type: scalar
+74.524073616105127
+
+
+# name: decay
+# type: matrix
+# rows: 1
+# columns: 5
+ 0.98250676193724007 0.98077643246381463 0.97904952619335373 0.97732603560729925 0.975605953205262
+
+
+# name: th
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: ideal
+# type: scalar
+0.00080312361400427439
+
+
+# name: psi_ideal
+# type: scalar
+35.95120482005165
+
+
+# name: ph_ideal
+# type: scalar
+106.54622911298746
+
+
+# name: other_ideal
+# type: scalar
+2482.6233727547688
+
+
+# name: disp
+# type: scalar
+0.00075474329207233116
+
+
+# name: psi_disp
+# type: scalar
+35.89986593262698
+
+
+# name: other_disp
+# type: scalar
+2371.7065370714186
+
+
+# name: measured
+# type: scalar
+0.00025747861547988896
+
+
+
+
+# name: Fn_other
+# type: matrix
+# rows: 1
+# columns: 5
+ 1968.8881643343209 1891.5866134253972 1781.162690014919 1653.7941792723773 1533.5651641175782
+
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 25
+# name: uv
+# type: sq_string
+# elements: 1
+# length: 6
+stored
+
+
+# name: psi_dns
+# type: scalar
+-39.966837233801272
+
+
+# name: psi_peak
+# type: matrix
+# rows: 1
+# columns: 3
+ -42.635601524760986 -41.369528300106602 -35.89538187653622
+
+
+# name: Delta
+# type: scalar
+40.545085483975932
+
+
+# name: corr
+# type: scalar
+0.40133868066607004
+
+
+# name: Theta_th
+# type: scalar
+93.710383223891384
+
+
+# name: Theta_dns
+# type: scalar
+134.25546870786732
+
+
+# name: run
+# type: sq_string
+# elements: 1
+# length: 16
+cutoff_dif_phi20
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+up
+
+
+# name: pm
+# type: scalar
+-1
+
+
+# name: omega
+# type: scalar
+0.12
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 3
+cyl
+
+
+# name: at
+# type: matrix
+# rows: 1
+# columns: 3
+ 2 2.5 3
+
+
+# name: focused
+# type: bool
+0
+
+
+# name: P1_nom
+# type: scalar
+0.8555458189232954
+
+
+# name: P2_nom
+# type: scalar
+0.9405214166522351
+
+
+# name: sigma
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.75355209665735989 0.76657984733713913
+
+
+# name: A
+# type: matrix
+# rows: 1
+# columns: 2
+ 0.00092059713176836824 0.000808665618111634
+
+
+# name: Fn
+# type: matrix
+# rows: 1
+# columns: 3
+ 67.119172745789413 62.309049364359595 57.844073414264649
+
+
+# name: Fn_mean
+# type: scalar
+62.424098508137881
+
+
+# name: Fn0
+# type: matrix
+# rows: 1
+# columns: 3
+ 70.982958980216466 66.823218644178411 62.907243443956609
+
+
+# name: Fn0_mean
+# type: scalar
+66.904473689450484
+
+
+# name: decay
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.94556741096825891 0.9324460962610025 0.91951371968471829
+
+
+# name: th
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 8
+# name: ideal
+# type: scalar
+365.08033102477168
+
+
+# name: psi_ideal
+# type: scalar
+-73.353065015237561
+
+
+# name: ph_ideal
+# type: scalar
+92.391511615395018
+
+
+# name: other_ideal
+# type: scalar
+4.9669889422425569e-56
+
+
+# name: disp
+# type: scalar
+305.18870778652706
+
+
+# name: psi_disp
+# type: scalar
+-73.494177008443458
+
+
+# name: other_disp
+# type: scalar
+4.9644622587819766e-56
+
+
+# name: measured
+# type: scalar
+397.9651796215278
+
+
+
+
+# name: Fn_other
+# type: scalar
+NaN
+
+
+
+
+
+
+
+# name: L
+# type: cell
+# rows: 9
+# columns: 3
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+wide_phi60
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+wide_phi60
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 17
+cancel_sum_phi135
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 17
+cancel_sum_phi135
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 16
+cancel_dif_phi30
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 16
+cancel_dif_phi90
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 16
+cutoff_sum_phi90
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 16
+cutoff_sum_phi90
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 16
+cutoff_dif_phi20
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 30
+(1) negligible dispersion, sum
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 31
+(1) negligible dispersion, diff
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 30
+(2) k_z1 + k_z2 = 0, sum, down
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 28
+(2) k_z1 + k_z2 = 0, sum, up
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 31
+(3) k_z1 = k_z2, diff, phi = 30
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 31
+(3) k_z1 = k_z2, diff, phi = 90
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 26
+(4) omega_s = 0.97 N, down
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 24
+(4) omega_s = 0.97 N, up
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 23
+(5) omega_d = 1.2 f, up
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: ifreq
+# type: scalar
+2
+
+
+# name: pm
+# type: scalar
+1
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+dn
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 5
+plane
+
+
+# name: at
+# type: double_range
+# base, limit, increment
+2.5 3.5 0.25
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: ifreq
+# type: scalar
+3
+
+
+# name: pm
+# type: scalar
+-1
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+up
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 3
+cyl
+
+
+# name: at
+# type: matrix
+# rows: 1
+# columns: 3
+ 3.5 4.25 5
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: ifreq
+# type: scalar
+2
+
+
+# name: pm
+# type: scalar
+1
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+dn
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 5
+plane
+
+
+# name: at
+# type: double_range
+# base, limit, increment
+1.5 2.1000000000000001 0.14999999999999999
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: ifreq
+# type: scalar
+2
+
+
+# name: pm
+# type: scalar
+1
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+up
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 5
+plane
+
+
+# name: at
+# type: double_range
+# base, limit, increment
+1.5 2.1000000000000001 0.14999999999999999
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: ifreq
+# type: scalar
+2
+
+
+# name: pm
+# type: scalar
+-1
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+dn
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 3
+cyl
+
+
+# name: at
+# type: matrix
+# rows: 1
+# columns: 3
+ 3 4 5
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: ifreq
+# type: scalar
+2
+
+
+# name: pm
+# type: scalar
+-1
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+dn
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 3
+cyl
+
+
+# name: at
+# type: matrix
+# rows: 1
+# columns: 3
+ 2 2.5 3
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: ifreq
+# type: scalar
+2
+
+
+# name: pm
+# type: scalar
+1
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+dn
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 5
+plane
+
+
+# name: at
+# type: double_range
+# base, limit, increment
+1.5 2.1000000000000001 0.14999999999999999
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: ifreq
+# type: scalar
+2
+
+
+# name: pm
+# type: scalar
+1
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+up
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 5
+plane
+
+
+# name: at
+# type: double_range
+# base, limit, increment
+1.5 2.1000000000000001 0.14999999999999999
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 5
+# name: ifreq
+# type: scalar
+2
+
+
+# name: pm
+# type: scalar
+-1
+
+
+# name: side
+# type: sq_string
+# elements: 1
+# length: 2
+up
+
+
+# name: surf
+# type: sq_string
+# elements: 1
+# length: 3
+cyl
+
+
+# name: at
+# type: matrix
+# rows: 1
+# columns: 3
+ 2 2.5 3
+
+
+
+
+
+
+
+# name: tab
+# type: matrix
+# rows: 9
+# columns: 12
+ 1 0.80000000000000004 105528.03401917274 113100.71728941251 103179.72366226735 103179.72366226735 111573.27016103813 29.15841530223091 28.817132656911458 1.2398216033624554 0.99859150114423756 1
+ 2 0.20000000000000001 7528.7298400562377 13026.004561420974 13746.95393615966 13746.95393615966 14628.143538855404 -60.505409703174536 -59.110371414761538 2.3880318096148394 0.70251849140300893 1
+ 3 0.90000000000000002 312.7093538137118 313.29616046504384 341.39790456415579 336.19345488316429 310.48734260069426 52.717413802622396 54.905376807779106 -6.0293920231038811 0.92747452346495374 0
+ 4 0.90000000000000002 238.13606247167988 238.70129303260231 205.19893881989645 201.99365910428335 176.84214890701674 34.702190661082327 26.606028494062492 -7.7927246895191509 0.88497682359305174 0
+ 5 0.20000000000000001 37.662048481197182 37.730384205748763 5.5065510695262052 2.8018637218657831 0.33548206028350597 15.323907661057333 -1.227614232484483 1.0217637156015313 0.13128355771276448 0
+ 6 0.10000000000000001 0.86440276315269982 0.86462978466131857 1.200232909686054e-12 1.0184119078872152e-12 5.5900020697371048e-14 41.750332328986424 -10.245225365276861 -165.23285521184619 0.0086096197543602503 0
+ 7 0.96999999999999997 1765.7993622329184 1819.5745053148707 2482.6233727547688 2371.7065370714186 2426.5974459690183 40.797151050179728 37.373273467774531 -11.033721488755395 0.94401396152504802 0
+ 8 0.96999999999999997 73.006338009668823 74.524073616105127 0.00080312361400427439 0.00075474329207233116 0.00025747861547988896 41.443610836267119 35.89986593262698 64.48128237256968 0.44223764403686955 0
+ 9 0.12 62.424098508137881 66.904473689450484 365.08033102477168 305.18870778652706 397.9651796215278 -39.966837233801272 -73.494177008443458 40.545085483975932 0.40133868066607004 0
+
+

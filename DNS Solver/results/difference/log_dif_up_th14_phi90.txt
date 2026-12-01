@@ -1,0 +1,96 @@
+  beam 1: omega = 0.573576, k = (6.28319, 0, -8.97528), Cg = (0.0612369, 0, 0.0428691), generator at (2.45197, 4.5, -1.43373), w amplitude 0.002, pedal, Uf = 0.000878, projection 0.999853, viscous compensation x1.00806
+  beam 2: omega = 0.241922, k = (3.84734e-16, 6.28319, 25.2315), Cg = (2.21451e-18, 0.0361656, -0.00900601), generator at (4.5, 2.07409, 0.604104), w amplitude 0.001193, pedal, Uf = 0.000673, projection 0.998842, viscous compensation x1.09494
+IGWBeamDNS: 96 x 96 x 225 points on 2 ranks, dt = 0.1, nu = 2e-06, kappa = 2e-06, f = 0.012, N = 1, z: Legendre-Gauss-Lobatto
+  penalty: tau_D = 2.79737e+08 (c = 1), tau_N = 8362.67 (c = 0.5), Neumann null eigenvalue index 220
+step       0  t =     0.000  E = 0.000000e+00  max|div u| = 0.00e+00  max|u| = 0.000e+00  max|w|_wall = 0.00e+00
+step     100  t =    10.000  E = 2.273140e-07  max|div u| = 8.78e-08  max|u| = 3.390e-04  max|w|_wall = 3.79e-13
+  wall time 36.0 s (0.360 s/step)
+step     200  t =    20.000  E = 4.166555e-06  max|div u| = 9.02e-07  max|u| = 1.383e-03  max|w|_wall = 3.85e-12
+  wall time 73.9 s (0.369 s/step)
+step     300  t =    30.000  E = 1.356857e-05  max|div u| = 9.43e-06  max|u| = 2.294e-03  max|w|_wall = 4.02e-11
+  wall time 119.4 s (0.398 s/step)
+step     400  t =    40.000  E = 2.626004e-05  max|div u| = 1.85e-05  max|u| = 2.874e-03  max|w|_wall = 7.87e-11
+  wall time 167.6 s (0.419 s/step)
+step     500  t =    50.000  E = 4.056389e-05  max|div u| = 3.06e-05  max|u| = 3.546e-03  max|w|_wall = 1.30e-10
+  wall time 216.5 s (0.433 s/step)
+step     600  t =    60.000  E = 5.554041e-05  max|div u| = 6.38e-05  max|u| = 4.160e-03  max|w|_wall = 2.72e-10
+  wall time 262.3 s (0.437 s/step)
+step     700  t =    70.000  E = 7.071330e-05  max|div u| = 4.57e-05  max|u| = 4.571e-03  max|w|_wall = 1.95e-10
+  wall time 308.0 s (0.440 s/step)
+step     800  t =    80.000  E = 8.571379e-05  max|div u| = 7.39e-05  max|u| = 5.017e-03  max|w|_wall = 3.15e-10
+  wall time 351.2 s (0.439 s/step)
+step     900  t =    90.000  E = 1.000393e-04  max|div u| = 8.88e-05  max|u| = 5.362e-03  max|w|_wall = 3.78e-10
+  wall time 393.9 s (0.438 s/step)
+step    1000  t =   100.000  E = 1.128472e-04  max|div u| = 5.00e-05  max|u| = 5.588e-03  max|w|_wall = 2.13e-10
+  wall time 435.6 s (0.436 s/step)
+step    1100  t =   110.000  E = 1.234555e-04  max|div u| = 1.10e-04  max|u| = 5.551e-03  max|w|_wall = 4.70e-10
+  wall time 473.8 s (0.431 s/step)
+step    1200  t =   120.000  E = 1.321009e-04  max|div u| = 6.93e-05  max|u| = 5.641e-03  max|w|_wall = 2.96e-10
+  wall time 511.1 s (0.426 s/step)
+step    1300  t =   130.000  E = 1.395221e-04  max|div u| = 7.29e-05  max|u| = 5.728e-03  max|w|_wall = 3.11e-10
+  wall time 549.2 s (0.422 s/step)
+step    1400  t =   140.000  E = 1.463228e-04  max|div u| = 1.06e-04  max|u| = 5.623e-03  max|w|_wall = 4.52e-10
+  wall time 587.8 s (0.420 s/step)
+step    1500  t =   150.000  E = 1.527975e-04  max|div u| = 4.63e-05  max|u| = 5.641e-03  max|w|_wall = 1.97e-10
+  wall time 626.8 s (0.418 s/step)
+step    1600  t =   160.000  E = 1.589636e-04  max|div u| = 1.09e-04  max|u| = 5.704e-03  max|w|_wall = 4.63e-10
+  wall time 670.1 s (0.419 s/step)
+step    1700  t =   170.000  E = 1.646652e-04  max|div u| = 8.64e-05  max|u| = 5.750e-03  max|w|_wall = 3.68e-10
+  wall time 716.4 s (0.421 s/step)
+step    1800  t =   180.000  E = 1.695604e-04  max|div u| = 6.17e-05  max|u| = 5.733e-03  max|w|_wall = 2.63e-10
+  wall time 761.0 s (0.423 s/step)
+step    1900  t =   190.000  E = 1.732814e-04  max|div u| = 1.16e-04  max|u| = 5.704e-03  max|w|_wall = 4.93e-10
+  wall time 801.3 s (0.422 s/step)
+step    2000  t =   200.000  E = 1.756907e-04  max|div u| = 6.03e-05  max|u| = 5.797e-03  max|w|_wall = 2.57e-10
+  wall time 844.1 s (0.422 s/step)
+step    2100  t =   210.000  E = 1.769528e-04  max|div u| = 1.01e-04  max|u| = 5.660e-03  max|w|_wall = 4.29e-10
+  wall time 891.9 s (0.425 s/step)
+step    2200  t =   220.000  E = 1.774777e-04  max|div u| = 9.63e-05  max|u| = 5.675e-03  max|w|_wall = 4.11e-10
+  wall time 932.8 s (0.424 s/step)
+step    2300  t =   230.000  E = 1.776565e-04  max|div u| = 5.61e-05  max|u| = 5.787e-03  max|w|_wall = 2.39e-10
+  wall time 977.4 s (0.425 s/step)
+step    2400  t =   240.000  E = 1.777114e-04  max|div u| = 1.19e-04  max|u| = 5.667e-03  max|w|_wall = 5.08e-10
+  wall time 1025.1 s (0.427 s/step)
+step    2500  t =   250.000  E = 1.777582e-04  max|div u| = 7.86e-05  max|u| = 5.724e-03  max|w|_wall = 3.35e-10
+  wall time 1069.2 s (0.428 s/step)
+step    2600  t =   260.000  E = 1.778150e-04  max|div u| = 8.83e-05  max|u| = 5.822e-03  max|w|_wall = 3.76e-10
+  wall time 1112.8 s (0.428 s/step)
+step    2700  t =   270.000  E = 1.778842e-04  max|div u| = 1.05e-04  max|u| = 5.702e-03  max|w|_wall = 4.48e-10
+  wall time 1156.3 s (0.428 s/step)
+step    2800  t =   280.000  E = 1.779724e-04  max|div u| = 6.11e-05  max|u| = 5.868e-03  max|w|_wall = 2.60e-10
+  wall time 1198.5 s (0.428 s/step)
+step    2900  t =   290.000  E = 1.780571e-04  max|div u| = 1.20e-04  max|u| = 5.901e-03  max|w|_wall = 5.10e-10
+  wall time 1244.8 s (0.429 s/step)
+step    3000  t =   300.000  E = 1.781391e-04  max|div u| = 8.86e-05  max|u| = 5.867e-03  max|w|_wall = 3.78e-10
+  wall time 1293.6 s (0.431 s/step)
+step    3100  t =   310.000  E = 1.782129e-04  max|div u| = 8.85e-05  max|u| = 5.771e-03  max|w|_wall = 3.77e-10
+  wall time 1342.1 s (0.433 s/step)
+step    3200  t =   320.000  E = 1.782842e-04  max|div u| = 1.19e-04  max|u| = 5.719e-03  max|w|_wall = 5.06e-10
+  wall time 1385.2 s (0.433 s/step)
+step    3300  t =   330.000  E = 1.783770e-04  max|div u| = 7.27e-05  max|u| = 5.796e-03  max|w|_wall = 3.10e-10
+  wall time 1429.1 s (0.433 s/step)
+step    3400  t =   340.000  E = 1.784768e-04  max|div u| = 1.15e-04  max|u| = 5.765e-03  max|w|_wall = 4.92e-10
+  wall time 1475.0 s (0.434 s/step)
+step    3500  t =   350.000  E = 1.785791e-04  max|div u| = 1.05e-04  max|u| = 5.768e-03  max|w|_wall = 4.48e-10
+  wall time 1520.0 s (0.434 s/step)
+step    3600  t =   360.000  E = 1.786760e-04  max|div u| = 8.31e-05  max|u| = 5.858e-03  max|w|_wall = 3.54e-10
+  wall time 1565.0 s (0.435 s/step)
+step    3700  t =   370.000  E = 1.787588e-04  max|div u| = 1.28e-04  max|u| = 5.837e-03  max|w|_wall = 5.44e-10
+  wall time 1610.0 s (0.435 s/step)
+step    3800  t =   380.000  E = 1.788532e-04  max|div u| = 8.32e-05  max|u| = 5.802e-03  max|w|_wall = 3.55e-10
+  wall time 1652.6 s (0.435 s/step)
+step    3900  t =   390.000  E = 1.789583e-04  max|div u| = 1.18e-04  max|u| = 5.965e-03  max|w|_wall = 5.05e-10
+  wall time 1694.8 s (0.435 s/step)
+step    4000  t =   400.000  E = 1.790718e-04  max|div u| = 1.18e-04  max|u| = 5.936e-03  max|w|_wall = 5.02e-10
+  wall time 1741.9 s (0.435 s/step)
+step    4100  t =   410.000  E = 1.791885e-04  max|div u| = 8.07e-05  max|u| = 5.851e-03  max|w|_wall = 3.44e-10
+  wall time 1787.5 s (0.436 s/step)
+step    4200  t =   420.000  E = 1.792894e-04  max|div u| = 1.28e-04  max|u| = 5.849e-03  max|w|_wall = 5.45e-10
+  wall time 1829.9 s (0.436 s/step)
+step    4300  t =   430.000  E = 1.793913e-04  max|div u| = 9.63e-05  max|u| = 5.941e-03  max|w|_wall = 4.11e-10
+  wall time 1872.3 s (0.435 s/step)
+step    4400  t =   440.000  E = 1.795022e-04  max|div u| = 1.13e-04  max|u| = 5.834e-03  max|w|_wall = 4.80e-10
+  wall time 1916.0 s (0.435 s/step)
+step    4500  t =   450.000  E = 1.796240e-04  max|div u| = 1.20e-04  max|u| = 5.879e-03  max|w|_wall = 5.12e-10
+  wall time 1958.5 s (0.435 s/step)
+  harmonics written for window [150.000000, 450.000000]

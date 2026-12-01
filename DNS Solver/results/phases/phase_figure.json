@@ -1,0 +1,100 @@
+[
+ {
+  "run": "pedal_phi30_eps1e-3",
+  "phi": 30,
+  "Theta_dns": 239.11825518101182,
+  "Theta_tube": 263.4848862176761,
+  "Theta_disp_curve": 239.21984214485457
+ },
+ {
+  "run": "pedal_phi60_eps1e-3",
+  "phi": 60,
+  "Theta_dns": 240.1277019811364,
+  "Theta_tube": 264.121207292026,
+  "Theta_disp_curve": 241.33253853580447
+ },
+ {
+  "run": "pedal_phi90_eps1e-3",
+  "phi": 90,
+  "Theta_dns": 240.09984185737005,
+  "Theta_tube": 265.27797319622994,
+  "Theta_disp_curve": 237.26606630103055
+ },
+ {
+  "run": "pedal_phi120_eps1e-3",
+  "phi": 120,
+  "Theta_dns": 219.86459520575397,
+  "Theta_tube": 266.4868729004154,
+  "Theta_disp_curve": 220.11293953618429
+ },
+ {
+  "run": "pedal_phi150_eps1e-3",
+  "phi": 150,
+  "Theta_dns": 185.73660684825177,
+  "Theta_tube": 266.5279771017184,
+  "Theta_disp_curve": 186.8842719211362
+ },
+ {
+  "run": "ref_phi30",
+  "phi": 30,
+  "Theta_dns": 239.6967523875639,
+  "Theta_tube": 265.37476726103955,
+  "Theta_disp_curve": 239.13882754672613
+ },
+ {
+  "run": "ref_phi60",
+  "phi": 60,
+  "Theta_dns": 243.43912157280016,
+  "Theta_tube": 266.15839142521406,
+  "Theta_disp_curve": 238.08046463988683
+ },
+ {
+  "run": "ref_phi90",
+  "phi": 90,
+  "Theta_dns": 240.51332414876765,
+  "Theta_tube": 267.0523191519321,
+  "Theta_disp_curve": 232.2710616934129
+ },
+ {
+  "run": "ref_phi120",
+  "phi": 120,
+  "Theta_dns": 211.93368196249799,
+  "Theta_tube": 267.56807677838714,
+  "Theta_disp_curve": 221.19687001560567
+ },
+ {
+  "run": "dif_up_th14_phi120",
+  "phi": 120,
+  "Theta_dns": 256.18784929694414,
+  "Theta_tube": 260.08217304509594,
+  "Theta_disp_curve": 256.74954948496816
+ },
+ {
+  "run": "dif_up_th14_phi150",
+  "phi": 150,
+  "Theta_dns": 263.8075255046632,
+  "Theta_tube": 261.9639471621507,
+  "Theta_disp_curve": 265.2006757079825
+ },
+ {
+  "run": "dif_dn_th11_phi60",
+  "phi": 60,
+  "Theta_dns": 86.9707158185808,
+  "Theta_tube": 83.69848340113788,
+  "Theta_disp_curve": 98.20297184027231
+ },
+ {
+  "run": "dif_dn_th11_phi90",
+  "phi": 90,
+  "Theta_dns": 83.13223075911958,
+  "Theta_tube": 81.49101264866533,
+  "Theta_disp_curve": 85.50814051953921
+ },
+ {
+  "run": "dif_dn_th11_phi120",
+  "phi": 120,
+  "Theta_dns": 86.64742549730852,
+  "Theta_tube": 80.67951710261877,
+  "Theta_disp_curve": 81.03859963884997
+ }
+]

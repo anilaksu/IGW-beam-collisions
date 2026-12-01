@@ -1,0 +1,4 @@
+# difference beams, kappa sigma = 2 pi: phi, F/(alpha^2 P1) at the collision, psi
+90 1.4084118 89.475159
+120 4459.1662 -29.396991
+150 72547.938 -14.979097

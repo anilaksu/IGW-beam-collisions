@@ -1,0 +1,17 @@
+run: runs/collision_phi90_eps2e-3
+grid 96 x 96 x 145, L = (9, 9, 6), f/N = 0.012, nu = 2e-06
+mother beam 1 (omega = 0.50): P = 9.5316e-07 (0.978 of nominal), sigma_eff = 0.782 (nominal 0.750), A_eff = 1.8975e-03 (nominal 2.0000e-03)
+mother beam 2 (omega = 0.30): P = 8.8137e-07 (0.904 of nominal), sigma_eff = 0.795 (nominal 0.750), A_eff = 1.3236e-03 (nominal 1.4760e-03)
+flux ratio P2/P1 = 0.925
+sum frequency (omega = 0.80): upward flux through z = [0.6, 0.9, 1.2, 1.5] : -3.237e-09 -7.492e-10 -1.135e-10 -9.838e-12
+sum frequency (omega = 0.80): downward flux through z = -[0.6, 0.9, 1.2, 1.5]: 3.429e-08 3.383e-08 3.147e-08 2.946e-08
+difference frequency (omega = 0.20): upward flux through z = [0.6, 0.9, 1.2, 1.5] : 2.923e-10 1.724e-10 6.624e-11 1.786e-11
+difference frequency (omega = 0.20): downward flux through z = -[0.6, 0.9, 1.2, 1.5]: 5.488e-10 6.333e-10 5.309e-10 3.421e-10
+sum frequency, DNS: F_down/P1 = 3.4824e-02, F_up/P1 = -1.4338e-03, F_down/(eps^2 P1) = 9672, F_up/(eps^2 P1) = -398 (eps = 1.898e-03)
+downward sum beam, DNS: horizontal direction psi = 44.9 deg, inclination 56.7 deg (free wave at omega_s: 53.1 deg)
+wedge criterion (manuscript, wide beams): up beam at psi = 16.6 deg, down beam at psi = 40.5 deg
+tube theory with the measured beams (A1 = 1.898e-03, A2 = 1.324e-03, sigma = 0.788): F_down = 2.8226e-08, F_up = 1.746e-42
+tube theory with the nominal beams: F_down = 3.6798e-08, F_up = 2.770e-39
+DNS / theory (measured beams): downward sum-frequency flux ratio = 1.176
+theory: downward spectral peak at psi = 41.0 deg
+downward sum beam, DNS directional spectrum on z = -0.9: flux-weighted mean psi = 42.1 deg, peak at 46.5 deg

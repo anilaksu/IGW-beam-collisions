@@ -1,0 +1,162 @@
+[
+ {
+  "Delta_R": -23.152477133290382,
+  "Delta_F": -22.38950162966128,
+  "Delta_sec": -0.7619143224983245,
+  "method": "plane spectra",
+  "run": "pedal_phi30_eps1e-3",
+  "Theta_th": 263.4848862176761,
+  "corr_tube": 0.9783968227066995,
+  "Theta_dns": 262.72297189517775
+ },
+ {
+  "Delta_R": -22.038283425750716,
+  "Delta_F": -19.217473226689318,
+  "Delta_sec": -2.8177031821562415,
+  "method": "plane spectra",
+  "run": "pedal_phi60_eps1e-3",
+  "Theta_th": 264.121207292026,
+  "corr_tube": 0.9833985593384527,
+  "Theta_dns": 261.3035041098697
+ },
+ {
+  "Delta_R": -21.825260900908155,
+  "Delta_F": -22.234492021394008,
+  "Delta_sec": 0.43913263092058624,
+  "method": "plane spectra",
+  "run": "pedal_phi90_eps1e-3",
+  "Theta_th": 265.27797319622994,
+  "corr_tube": 0.9641447362627537,
+  "Theta_dns": 265.71710582715053
+ },
+ {
+  "Delta_R": -22.04615051873034,
+  "Delta_F": -21.283575646644735,
+  "Delta_sec": -0.7462881087410937,
+  "method": "plane spectra",
+  "run": "pedal_phi90_eps2e-3",
+  "Theta_th": 265.27797319622994,
+  "corr_tube": 0.9637458255385803,
+  "Theta_dns": 264.5316850874888
+ },
+ {
+  "Delta_R": -42.14128768268737,
+  "Delta_F": -35.97943344701038,
+  "Delta_sec": -5.726468032687975,
+  "method": "plane spectra",
+  "run": "pedal_phi120_eps1e-3",
+  "Theta_th": 266.4868729004154,
+  "corr_tube": 0.909866699792616,
+  "Theta_dns": 260.7604048677274
+ },
+ {
+  "Delta_R": -81.17604734739719,
+  "Delta_F": -73.31429889300163,
+  "Delta_sec": -7.6135929159654925,
+  "method": "plane spectra",
+  "run": "pedal_phi150_eps1e-3",
+  "Theta_th": 266.5279771017184,
+  "corr_tube": 0.6317986521554289,
+  "Theta_dns": 258.9143841857529
+ },
+ {
+  "Delta_R": -23.895206720189165,
+  "Delta_F": -20.795222485584997,
+  "Delta_sec": -3.1009544428210236,
+  "method": "plane spectra",
+  "run": "ref_phi30",
+  "Theta_th": 265.37476726103955,
+  "corr_tube": 0.9796787303833405,
+  "Theta_dns": 262.2738128182185
+ },
+ {
+  "Delta_R": -19.915424740882372,
+  "Delta_F": -21.487248913856572,
+  "Delta_sec": 1.5875051738052781,
+  "method": "plane spectra",
+  "run": "ref_phi60",
+  "Theta_th": 266.15839142521406,
+  "corr_tube": 0.9569557270243003,
+  "Theta_dns": 267.7458965990193
+ },
+ {
+  "Delta_R": -22.998596927608432,
+  "Delta_F": -29.06870128335857,
+  "Delta_sec": 6.0846664872595815,
+  "method": "plane spectra",
+  "run": "ref_phi90",
+  "Theta_th": 267.0523191519321,
+  "corr_tube": 0.923696980772226,
+  "Theta_dns": 273.1369856391917
+ },
+ {
+  "Delta_R": -53.02329978486534,
+  "Delta_F": -44.42247370629728,
+  "Delta_sec": -7.865908335629144,
+  "method": "plane spectra",
+  "run": "ref_phi120",
+  "Theta_th": 267.56807677838714,
+  "corr_tube": 0.8910891889325292,
+  "Theta_dns": 259.70216844275797
+ },
+ {
+  "Delta_R": -26.826649927525217,
+  "Delta_F": -42.01771016653431,
+  "Delta_sec": 15.19106023900909,
+  "method": "theory spectrum",
+  "run": "dif_up_th14_phi90",
+  "Theta_th": 262.68546106617333,
+  "corr_tube": 0.42708195340880334,
+  "Theta_dns": 277.87652130518245
+ },
+ {
+  "Delta_R": -3.894323748151788,
+  "Delta_F": -5.43360787124726,
+  "Delta_sec": 1.5392841230954843,
+  "method": "theory spectrum",
+  "run": "dif_up_th14_phi120",
+  "Theta_th": 260.08217304509594,
+  "corr_tube": 0.6535180812999208,
+  "Theta_dns": 261.62145716819145
+ },
+ {
+  "Delta_R": 1.8435783425125056,
+  "Delta_F": 2.028483446958245,
+  "Delta_sec": -0.1849051044457326,
+  "method": "theory spectrum",
+  "run": "dif_up_th14_phi150",
+  "Theta_th": 261.9639471621507,
+  "corr_tube": 0.701423205544273,
+  "Theta_dns": 261.77904205770494
+ },
+ {
+  "Delta_R": 3.2722324174429525,
+  "Delta_F": 9.488115498484506,
+  "Delta_sec": -6.215883081041568,
+  "method": "theory spectrum",
+  "run": "dif_dn_th11_phi60",
+  "Theta_th": 83.69848340113786,
+  "corr_tube": 0.5895872809930391,
+  "Theta_dns": 77.4826003200963
+ },
+ {
+  "Delta_R": 1.641218110454248,
+  "Delta_F": 4.244179352123115,
+  "Delta_sec": -2.602961241668879,
+  "method": "theory spectrum",
+  "run": "dif_dn_th11_phi90",
+  "Theta_th": 81.49101264866533,
+  "corr_tube": 0.6872234176480702,
+  "Theta_dns": 78.88805140699645
+ },
+ {
+  "Delta_R": 5.967908394689775,
+  "Delta_F": 0.45282798992461376,
+  "Delta_sec": 5.515080404765172,
+  "method": "theory spectrum",
+  "run": "dif_dn_th11_phi120",
+  "Theta_th": 80.67951710261877,
+  "corr_tube": 0.6830788931089214,
+  "Theta_dns": 86.19459750738395
+ }
+]

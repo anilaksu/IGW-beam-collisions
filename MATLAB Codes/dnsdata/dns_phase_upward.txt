@@ -1,0 +1,5 @@
+# kind (1: sheet-like A, upward sum; 2: sheet-like A, downward sum; 3: upward difference, theta2 = 14 deg, kappa sigma = 2 pi), phi, Theta_w of the simulation, Theta_w of the theory (deg)
+1 90 100.41635 88.473404
+2 90 266.47088 268.23755
+3 120 -97.262661 -84.746779
+3 150 -86.621782 -87.108059

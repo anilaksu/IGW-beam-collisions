@@ -1,0 +1,155 @@
+[
+ {
+  "run": "pedal_phi90_eps1e-3",
+  "surface": "plane",
+  "Delta_tube": -25.178131338859906,
+  "corr_tube": 0.9641447362627537,
+  "Theta_th": 265.27797319622994,
+  "Delta_dispersed": 2.6422419242432444,
+  "corr_dispersed": 0.9894349170569967
+ },
+ {
+  "run": "pedal_phi90_eps2e-3",
+  "surface": "plane",
+  "Delta_tube": -25.435287168715064,
+  "corr_tube": 0.9637458255385803,
+  "Theta_th": 265.27797319622994,
+  "Delta_dispersed": 2.287003666281027,
+  "corr_dispersed": 0.988659049959521
+ },
+ {
+  "run": "ref_phi30",
+  "surface": "plane",
+  "Delta_tube": -25.67801487347567,
+  "corr_tube": 0.9796787303833405,
+  "Theta_th": 265.37476726103955,
+  "Delta_dispersed": 0.008718985287921718,
+  "corr_dispersed": 0.9927433295293772
+ },
+ {
+  "run": "ref_phi60",
+  "surface": "plane",
+  "Delta_tube": -22.719269852413902,
+  "corr_tube": 0.9569557270243003,
+  "Theta_th": 266.15839142521406,
+  "Delta_dispersed": 4.295727157639272,
+  "corr_dispersed": 0.9831373112644204
+ },
+ {
+  "run": "ref_phi90",
+  "surface": "plane",
+  "Delta_tube": -26.538995003164498,
+  "corr_tube": 0.923696980772226,
+  "Theta_th": 267.0523191519321,
+  "Delta_dispersed": 8.312029217032649,
+  "corr_dispersed": 0.9733036628848801
+ },
+ {
+  "run": "ref_phi120",
+  "surface": "plane",
+  "Delta_tube": -55.634394815889124,
+  "corr_tube": 0.8910891889325292,
+  "Theta_th": 267.56807677838714,
+  "Delta_dispersed": -9.120999465200713,
+  "corr_dispersed": 0.9255514179498028
+ },
+ {
+  "run": "conical_headon",
+  "surface": "plane",
+  "Delta_tube": -109.10164121246886,
+  "corr_tube": 0.5446697643004151,
+  "Theta_th": 258.1115885500397,
+  "Delta_dispersed": 26.817964126551168,
+  "corr_dispersed": 0.7190967870423336
+ },
+ {
+  "run": "dif_up_th14_phi90",
+  "surface": "cyl",
+  "Delta_tube": -26.826649927525217,
+  "corr_tube": 0.42708195340880334,
+  "Theta_th": 262.68546106617333,
+  "Delta_dispersed": -19.188531723843983,
+  "corr_dispersed": 0.6439605239455445
+ },
+ {
+  "run": "dif_up_th14_phi120",
+  "surface": "cyl",
+  "Delta_tube": -3.894323748151788,
+  "corr_tube": 0.6535180812999208,
+  "Theta_th": 260.08217304509594,
+  "Delta_dispersed": -5.166142932726006,
+  "corr_dispersed": 0.7060308651492921
+ },
+ {
+  "run": "dif_up_th14_phi150",
+  "surface": "cyl",
+  "Delta_tube": 1.8435783425125056,
+  "corr_tube": 0.701423205544273,
+  "Theta_th": 261.9639471621507,
+  "Delta_dispersed": -0.8246436353192068,
+  "corr_dispersed": 0.6861272195637156
+ },
+ {
+  "run": "dif_dn_th11_phi60",
+  "surface": "cyl",
+  "Delta_tube": 3.2722324174429525,
+  "corr_tube": 0.5895872809930391,
+  "Theta_th": 83.69848340113786,
+  "Delta_dispersed": -9.156005760247245,
+  "corr_dispersed": 0.6589007588862896
+ },
+ {
+  "run": "dif_dn_th11_phi90",
+  "surface": "cyl",
+  "Delta_tube": 1.641218110454248,
+  "corr_tube": 0.6872234176480702,
+  "Theta_th": 81.49101264866533,
+  "Delta_dispersed": -1.9952399874883078,
+  "corr_dispersed": 0.6982494349382663
+ },
+ {
+  "run": "dif_dn_th11_phi120",
+  "surface": "cyl",
+  "Delta_tube": 5.967908394689775,
+  "corr_tube": 0.6830788931089214,
+  "Theta_th": 80.67951710261877,
+  "Delta_dispersed": 3.98129123362239,
+  "corr_dispersed": 0.6909396821166817
+ },
+ {
+  "run": "pedal_phi30_eps1e-3",
+  "surface": "plane",
+  "Delta_tube": -24.36663103666431,
+  "corr_tube": 0.9783968227066995,
+  "Theta_th": 263.4848862176761,
+  "Delta_dispersed": -0.1119608365268284,
+  "corr_dispersed": 0.987005972518268
+ },
+ {
+  "run": "pedal_phi60_eps1e-3",
+  "surface": "plane",
+  "Delta_tube": -23.993505310889585,
+  "corr_tube": 0.9833985593384527,
+  "Theta_th": 264.121207292026,
+  "Delta_dispersed": -1.6699439313352624,
+  "corr_dispersed": 0.993414075830607
+ },
+ {
+  "run": "pedal_phi120_eps1e-3",
+  "surface": "plane",
+  "Delta_tube": -46.62227769466141,
+  "corr_tube": 0.909866699792616,
+  "Theta_th": 266.4868729004154,
+  "Delta_dispersed": -3.7327362569227387,
+  "corr_dispersed": 0.961827324837834
+ },
+ {
+  "run": "pedal_phi150_eps1e-3",
+  "surface": "plane",
+  "Delta_tube": -80.79137025346665,
+  "corr_tube": 0.6317986521554289,
+  "Theta_th": 266.5279771017184,
+  "Delta_dispersed": -3.3445006245384064,
+  "corr_dispersed": 0.7612648696600558
+ }
+]

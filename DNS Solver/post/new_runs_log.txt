@@ -1,0 +1,65 @@
+newRunsAnalysis.m   24-Nov-2026 10:27:45
+
+(1) negligible dispersion, sum  (wide_phi60, omega = 0.8, dn beam, plane r/z = [2.5 2.75 3 3.25 3.5])
+    mother waves at the collision: P/P_nominal = 0.90, 1.00, sigma = 1.217, 1.250, A = 0.000292, 0.000222 (focused wave makers)
+    F/(alpha^2 P1): simulation 1.06e+05 (1.01e+05-1.09e+05; viscous decay removed 1.13e+05), opposite side 0.0443
+    theory: ideal tubes 1.03e+05, dispersed beams 1.03e+05, measured beams 1.12e+05; opposite side ideal 3.26e-105, dispersed 3.26e-105
+    direction: simulation 29.2 deg, theory 28.8 (ideal) 28.8 (dispersed); phase: Theta_th = -90.9 deg, Delta = 1.2 deg (correlation 1.00)
+
+(1) negligible dispersion, diff  (wide_phi60, omega = 0.2, up beam, cyl r/z = [3.5 4.25 5])
+    mother waves at the collision: P/P_nominal = 0.90, 1.00, sigma = 1.217, 1.250, A = 0.000292, 0.000222 (focused wave makers)
+    F/(alpha^2 P1): simulation 7.53e+03 (5.9e+03-9.09e+03; viscous decay removed 1.3e+04), u_h from p
+    theory: ideal tubes 1.37e+04, dispersed beams 1.37e+04, measured beams 1.46e+04; opposite side ideal 0, dispersed 0
+    direction: simulation -60.5 deg, theory -59.1 (ideal) -59.1 (dispersed); phase: Theta_th = 88.7 deg, Delta = 2.4 deg (correlation 0.70)
+
+(2) k_z1 + k_z2 = 0, sum, down  (cancel_sum_phi135, omega = 0.9, dn beam, plane r/z = [1.5 1.65 1.8 1.95 2.1])
+    mother waves at the collision: P/P_nominal = 0.97, 0.99, sigma = 0.774, 0.829, A = 0.000953, 0.000681
+    F/(alpha^2 P1): simulation 313 (306-319; viscous decay removed 313), opposite side 238
+    theory: ideal tubes 341, dispersed beams 336, measured beams 310; opposite side ideal 205, dispersed 202
+    direction: simulation 52.7 deg, theory 54.9 (ideal) 54.9 (dispersed); phase: Theta_th = -124.0 deg, Delta = -6.0 deg (correlation 0.93)
+
+(2) k_z1 + k_z2 = 0, sum, up  (cancel_sum_phi135, omega = 0.9, up beam, plane r/z = [1.5 1.65 1.8 1.95 2.1])
+    mother waves at the collision: P/P_nominal = 0.97, 0.99, sigma = 0.774, 0.829, A = 0.000953, 0.000681
+    F/(alpha^2 P1): simulation 238 (222-255; viscous decay removed 239), opposite side 313
+    theory: ideal tubes 205, dispersed beams 202, measured beams 177; opposite side ideal 341, dispersed 336
+    direction: simulation 34.7 deg, theory 26.6 (ideal) 26.6 (dispersed); phase: Theta_th = -131.1 deg, Delta = -7.8 deg (correlation 0.88)
+
+(3) k_z1 = k_z2, diff, phi = 30  (cancel_dif_phi30, omega = 0.2, dn beam, cyl r/z = [3 4 5])
+    mother waves at the collision: P/P_nominal = 0.98, 0.89, sigma = 0.643, 0.814, A = 0.00154, 0.000632
+    F/(alpha^2 P1): simulation 37.7 (29.7-47.6; viscous decay removed 37.7), u_h from p
+    theory: ideal tubes 5.51, dispersed beams 2.8, measured beams 0.335; opposite side ideal 4.6e-08, dispersed 1.86e-10
+    direction: simulation 15.3 deg, theory 4.4 (ideal) -1.2 (dispersed); phase: Theta_th = 100.8 deg, Delta = 1.0 deg (correlation 0.13)
+
+(3) k_z1 = k_z2, diff, phi = 90  (cancel_dif_phi90, omega = 0.1, dn beam, cyl r/z = [2 2.5 3])
+    mother waves at the collision: P/P_nominal = 0.97, 0.97, sigma = 0.772, 0.821, A = 0.00191, 0.00136
+    F/(alpha^2 P1): simulation 0.864 (0.114-1.96; viscous decay removed 0.865), u_h stored
+    theory: ideal tubes 1.2e-12, dispersed beams 1.02e-12, measured beams 5.59e-14; opposite side ideal 9.42e-14, dispersed 4.77e-14
+    direction: simulation 41.8 deg, theory -11.2 (ideal) -10.2 (dispersed); phase: Theta_th = 34.2 deg, Delta = -165.2 deg (correlation 0.01)
+
+(4) omega_s = 0.97 N, down  (cutoff_sum_phi90, omega = 0.97, dn beam, plane r/z = [1.5 1.65 1.8 1.95 2.1])
+    mother waves at the collision: P/P_nominal = 0.94, 0.96, sigma = 0.769, 0.786, A = 0.000948, 0.000785
+    F/(alpha^2 P1): simulation 1.77e+03 (1.53e+03-1.97e+03; viscous decay removed 1.82e+03), opposite side 73
+    theory: ideal tubes 2.48e+03, dispersed beams 2.37e+03, measured beams 2.43e+03; opposite side ideal 0.000803, dispersed 0.000755
+    direction: simulation 40.8 deg, theory 37.4 (ideal) 37.4 (dispersed); phase: Theta_th = -128.1 deg, Delta = -11.0 deg (correlation 0.94)
+
+(4) omega_s = 0.97 N, up  (cutoff_sum_phi90, omega = 0.97, up beam, plane r/z = [1.5 1.65 1.8 1.95 2.1])
+    mother waves at the collision: P/P_nominal = 0.94, 0.96, sigma = 0.769, 0.786, A = 0.000948, 0.000785
+    F/(alpha^2 P1): simulation 73 (46.9-96.1; viscous decay removed 74.5), opposite side 1.77e+03
+    theory: ideal tubes 0.000803, dispersed beams 0.000755, measured beams 0.000257; opposite side ideal 2.48e+03, dispersed 2.37e+03
+    direction: simulation 41.4 deg, theory 36.0 (ideal) 35.9 (dispersed); phase: Theta_th = 72.7 deg, Delta = 64.5 deg (correlation 0.44)
+
+(5) omega_d = 1.2 f, up  (cutoff_dif_phi20, omega = 0.12, up beam, cyl r/z = [2 2.5 3])
+    mother waves at the collision: P/P_nominal = 0.86, 0.94, sigma = 0.754, 0.767, A = 0.000921, 0.000809
+    F/(alpha^2 P1): simulation 62.4 (57.8-67.1; viscous decay removed 66.9), u_h stored
+    theory: ideal tubes 365, dispersed beams 305, measured beams 398; opposite side ideal 4.97e-56, dispersed 4.96e-56
+    direction: simulation -40.0 deg, theory -73.4 (ideal) -73.5 (dispersed); phase: Theta_th = 93.7 deg, Delta = 40.5 deg (correlation 0.40)
+
+(1) analytical solutions, configuration A, phi = 60 deg, kappa sigma = 2.5 pi
+    sum, dn beam: Cauchy tube-beam solution (f/N = 0.000) 1.044e+05, direction 28.8 deg, Theta_w = -90.0 deg
+    sum, dn beam: Cauchy tube-beam solution (f/N = 0.012) 1.033e+05, direction 28.8 deg, Theta_w = -90.9 deg
+    sum: vertical-velocity solution (Appendix D, f = 0) up 6.195e-25, down 1.044e+05
+    sum: wide-beam ray (wedge) direction 28.99 deg, carrier phase Theta_w = -91.0 deg (Eq. PhaseShift)
+    difference, up beam: Cauchy tube-beam solution (f/N = 0.000) 1.356e+04, direction -59.1 deg, Theta_w = 90.0 deg
+    difference, up beam: Cauchy tube-beam solution (f/N = 0.012) 1.378e+04, direction -59.1 deg, Theta_w = 88.7 deg
+    difference: vertical-velocity solution (Appendix D, f = 0) up 1.356e+04, down 5.374e-09
+    difference: wide-beam ray (wedge) direction [-59.92 -79.4] deg, carrier phase Theta_w = 89.8 deg (Eq. PhaseShift)

@@ -1,0 +1,55 @@
+# Beam collision, manuscript configuration: omega1 = 0.5 N (upward), omega2 = 0.3 N (downward),
+# equal horizontal wavenumber kappa = 2 pi / lambda_x, right-angle collision (phi = 90 deg),
+# f/N = 0.012, Gaussian tube beams with kappa*sigma = 1.5 pi, equal nominal energy flux.
+# Units: N = 1, lambda_x = 1 (so kappa = 2 pi), time in 1/N.
+output_dir = runs/pedal_phi90_eps2e-3
+Nx = 96
+Ny = 96
+Nz = 144
+Lx = 9.0
+Ly = 9.0
+Lz = 6.0
+f = 0.012
+N = 1.0
+nu = 2e-6
+kappa = 2e-6
+dt = 0.1
+order = 3
+nsteps = 2300
+log_every = 100
+checkpoint_every = 500
+sponge_strength = 1.0
+sponge_x = 1.0
+sponge_y = 1.0
+sponge_z = 0.6
+collision_x = 4.5
+collision_y = 4.5
+collision_z = 0.0
+# wave makers: virtual forcing pedal (Zhou & Diamessis 2013; Aksu 2017), viscous losses up to
+# the collision point compensated; z: Legendre-Gauss-Lobatto collocation
+wavemaker = pedal
+viscous_compensation = 1
+z_basis = legendre
+nbeams = 2
+# beam 1: omega1 = 0.5, upward, propagating in +x
+beam1_omega = 0.5
+beam1_kh = 6.283185307179586
+beam1_azimuth_deg = 0
+beam1_dir = 1
+beam1_sigma = 0.75
+beam1_amp = 2.0e-3
+beam1_distance = 2.5
+beam1_ramp = 10
+# beam 2: omega2 = 0.3, downward, propagating in +y; amplitude for equal energy flux (0.738 A1)
+beam2_omega = 0.3
+beam2_kh = 6.283185307179586
+beam2_azimuth_deg = 90
+beam2_dir = -1
+beam2_sigma = 0.75
+beam2_amp = 1.476e-3
+beam2_distance = 2.5
+beam2_ramp = 10
+# time-harmonic analysis: omega1, omega2, omega1+omega2, omega1-omega2
+harmonic_omegas = 0.5, 0.3, 0.8, 0.2
+harmonic_t1 = 100
+harmonic_t2 = 230

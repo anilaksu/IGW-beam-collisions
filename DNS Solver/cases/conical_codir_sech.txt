@@ -1,0 +1,53 @@
+# conical_codir with the sech transverse profile of both mother waves (Eq. Profiles)
+# Conical difference-frequency waves: co-directional collision (phi = 0) of an upward omega1 = 0.5 N beam and a
+# downward omega2 = 0.3 N beam, tube beams kappa*sigma = pi, equal energy flux, eps = 2e-3, f/N = 0.012.
+# Nz = 224 resolves the vertical wavelength 0.21 lambda_x of the omega_d = 0.2 N waves.
+output_dir = runs/conical_codir_sech
+Nx = 96
+Ny = 96
+Nz = 224
+Lx = 9.0
+Ly = 9.0
+Lz = 6.0
+f = 0.012
+N = 1.0
+nu = 2e-6
+kappa = 2e-6
+dt = 0.1
+order = 3
+nsteps = 4500
+log_every = 100
+checkpoint_every = 500
+sponge_strength = 1.0
+sponge_x = 1.0
+sponge_y = 1.0
+sponge_z = 0.6
+collision_x = 4.5
+collision_y = 4.5
+collision_z = 0.0
+wavemaker = pedal
+viscous_compensation = 1
+z_basis = legendre
+nbeams = 2
+beam1_omega = 0.5
+beam1_kh = 6.283185307179586
+beam1_azimuth_deg = 0
+beam1_dir = 1
+beam1_sigma = 0.5
+beam1_amp = 2.0e-3
+beam1_distance = 2.5
+beam1_ramp = 10
+beam2_omega = 0.3
+beam2_kh = 6.283185307179586
+beam2_azimuth_deg = 0
+beam2_dir = -1
+beam2_sigma = 0.5
+beam2_amp = 1.476e-3
+beam2_distance = 2.5
+beam2_ramp = 10
+harmonic_omegas = 0.5, 0.3, 0.8, 0.2
+harmonic_t1 = 150
+harmonic_t2 = 450
+
+beam1_profile = sech
+beam2_profile = sech

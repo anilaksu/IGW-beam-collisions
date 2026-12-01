@@ -1,0 +1,23 @@
+# Validation 1: exact standing inertia-gravity mode between free-slip walls (linear)
+output_dir = runs/mode_linear
+Nx = 32
+Ny = 16
+Nz = 32
+Lx = 2.0
+Ly = 2.0
+Lz = 2.0
+f = 0.1
+N = 1.0
+nu = 1e-3
+kappa = 1e-3
+dt = 0.02
+order = 3
+nsteps = 500
+log_every = 100
+linear = 1
+mode_test = 1
+mode_amp = 1e-3
+mode_nx = 2
+mode_ny = 1
+mode_nz = 3
+final_fields = 0
